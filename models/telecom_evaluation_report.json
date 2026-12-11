@@ -1,0 +1,23 @@
+{
+    "Logistic Regression (Baseline)": {
+        "Accuracy": 0.982,
+        "Precision": 0.8333,
+        "Recall": 0.8537,
+        "F1-Score": 0.8434,
+        "ROC-AUC": 0.9955
+    },
+    "Random Forest Classifier": {
+        "Accuracy": 0.9986,
+        "Precision": 1.0,
+        "Recall": 0.9756,
+        "F1-Score": 0.9877,
+        "ROC-AUC": 1.0
+    },
+    "XGBoost Classifier": {
+        "Accuracy": 0.9986,
+        "Precision": 0.9762,
+        "Recall": 1.0,
+        "F1-Score": 0.988,
+        "ROC-AUC": 1.0
+    }
+}

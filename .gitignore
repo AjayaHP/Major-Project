@@ -1,0 +1,72 @@
+# ==============================================================================
+# Git Ignore Configuration - Rural Digital Connectivity Framework
+# ==============================================================================
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+frontend-technician/.env
+
+# Python Virtual Environments & Bytecode Cache
+venv/
+.venv/
+env/
+ENV/
+backend/venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+
+# Node.js Dependencies & Build Outputs
+node_modules/
+frontend/node_modules/
+frontend-technician/node_modules/
+dist/
+dist-ssr/
+frontend/dist/
+frontend-technician/dist/
+.vite/
+*.local
+
+# Logs & Runtime Files
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.pid
+*.seed
+
+# SQLite Runtime & WAL Files (keep schema/seed, exclude live WAL/SHM locks)
+*.db-shm
+*.db-wal
+*.db-journal
+
+# Oversized Raw Datasets (>50MB - exceeds GitHub 100MB file limit; unused by active app)
+data/Dataset/404.csv
+data/Dataset/405.csv
+
+# Backups & Temporary Files
+backups/
+*.bak
+*.bak2
+*.tmp
+*.swp
+*.swo
+*~
+
+# IDE & OS Files
+.vscode/*
+!.vscode/settings.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
